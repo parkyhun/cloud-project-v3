@@ -1,0 +1,20 @@
+# 로컬 테스트 파일
+*.log
+*.tmp
+test-results/
+temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 시스템
+.DS_Store
+__pycache__/
+*.pyc
+
+# 테스트 결과 (개인용)
+load-test-results.json
+performance-metrics.csv
